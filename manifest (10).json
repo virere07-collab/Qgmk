@@ -1,0 +1,10 @@
+{
+    "display_name": "Quick Tools: QoL Extras",
+    "loading_order": 20,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "Ray",
+    "version": "1.0.0"
+}
