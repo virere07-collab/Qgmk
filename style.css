@@ -160,3 +160,19 @@
     position: static; transform: none; width: auto; max-height: 60vh; max-height: 60dvh;
     background: transparent; border: 0; padding: 4px 0;
 }
+
+/* ---------- chat bar button + menu ---------- */
+#qx_btn { cursor: pointer; opacity: .75; padding: 0 6px; align-self: center; }
+#qx_btn:hover, #qx_btn:focus-visible, #qx_btn.qx-on { opacity: 1; }
+#qx_btn.qx-on { color: var(--SmartThemeQuoteColor, #8ab4f8); }
+#qx_menu {
+    position: fixed; left: 6px; z-index: 5200; box-sizing: border-box; width: min(230px, calc(100vw - 12px)); padding: 6px;
+    color: var(--SmartThemeBodyColor, #ddd); background: var(--SmartThemeBlurTintColor, #222);
+    border: 1px solid var(--SmartThemeBorderColor, #555); border-radius: 12px;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, .45); backdrop-filter: blur(var(--SmartThemeBlurStrength, 10px)); text-align: left;
+}
+#qx_menu[hidden] { display: none; }
+.qx-row { display: flex; align-items: center; gap: 14px; padding: 11px 10px; border-radius: 8px; cursor: pointer; user-select: none; touch-action: manipulation; }
+.qx-row:hover, .qx-row:focus-visible { background: rgba(127, 127, 127, .18); outline: none; }
+.qx-row > i { width: 1.4em; flex: none; text-align: center; opacity: .85; }
+                      
