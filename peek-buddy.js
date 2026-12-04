@@ -31,6 +31,7 @@ let watch = null;
 let last = '';
 let current = null; // buddy being shown
 let panel;
+let togglePanel;
 let embedded; // copy of the editor inside the Quick Tools drawer
 let editing = 0; // buddy being edited in the panel
 let listOpen = false;
@@ -353,6 +354,7 @@ export function initPeekBuddy(mount) {
         if (!panel.hidden) editing = Math.max(0, settings().buddies.indexOf(buddyFor(settings(), character()?.avatar)));
         renderPanel();
     };
+    togglePanel = toggle;
     $('#extensionsMenu').append(`
         <div id="pb_quick" class="list-group-item flex-container flexGap5">
             <div class="fa-solid fa-face-smile-wink extensionsMenuExtensionButton"></div>
@@ -400,3 +402,6 @@ export function initPeekBuddy(mount) {
     eventSource.on(eventTypes.CHAT_CHANGED, () => renderPanel());
     scheduleIdle();
 }
+
+export function togglePeekPanel() { togglePanel?.(); }
+        
